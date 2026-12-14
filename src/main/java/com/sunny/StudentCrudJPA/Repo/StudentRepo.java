@@ -17,7 +17,6 @@ public interface StudentRepo extends JpaRepository<Student, Integer>
          * provides ready-made methods  to perform CRUD
          * methods like save(), FindAll(), Delete()
          * additional features such as Paggination and sorting
-         *
-         *     JpaRepository <Table name , Primary key> must
-         */
+         * JpaRepository <Table name , Primary key> must
+         **/
 

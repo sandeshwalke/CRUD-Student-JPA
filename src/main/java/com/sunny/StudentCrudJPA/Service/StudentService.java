@@ -55,6 +55,8 @@ public class StudentService
         if (student.getAge() != null) db.setAge(student.getAge());
         if (student.getEmail() != null) db.setEmail(student.getEmail());
         if (student.getName() != null) db.setName(student.getName());
+        if (student.getName() != null) db.setName(student.getName());
+
         return studentRepo.save(db);
     }
 

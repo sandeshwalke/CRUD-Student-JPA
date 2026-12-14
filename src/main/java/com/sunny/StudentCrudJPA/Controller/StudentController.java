@@ -9,7 +9,7 @@ import java.util.List;
 
 @RestController
 @RequestMapping("API/std")
-public class StudentController 
+public class    StudentController
 {
     @Autowired  // using dependency of service class
     private StudentService service;
@@ -19,7 +19,7 @@ public class StudentController
     {
         return service.saveStudent(student);
     }
-
+    @CrossOrigin(origins = "http://127.0.0.1:5500")
     @GetMapping("/all")
     public List<Student> fetchAllStudents()
     {
